@@ -1,0 +1,41 @@
+id,query_tr,query_en,category
+0,Python'da liste nasıl oluşturulur?, How do you create a list in Python? ,coding
+1,Ankara'nın nüfusu kaç?, What is the population of Ankara? ,geography
+2,Kahve uykuyu nasıl etkiler?, How does coffee affect sleep? ,general
+3,Bir CV'de hangi bölümler olmalı?, What sections should be included in a CV? ,career
+4,Git'te branch nasıl açılır?, How do you create a branch in Git? ,coding
+5,Makine öğrenmesi nedir?, What is machine learning? ,general
+6,Su kaç derecede kaynar?, At what temperature does water boil? ,general
+7,Türkiye'nin başkenti neresidir?, What is the capital of Turkey? ,geography
+8,Python'da dictionary nasıl kullanılır?, How do you use a dictionary in Python? ,coding
+9,REST API nedir?, What is a REST API? ,coding
+10,Docker container nasıl durdurulur?, How do you stop a Docker container? ,coding
+11,SQL'de join türleri nelerdir?, What are the types of joins in SQL? ,coding
+12,2024 vergi oranı nedir?, What is the tax rate for 2024? ,finance
+13,Python 2'de print nasıl kullanılır?, How do you use print in Python 2? ,coding
+14,Dolar bugün kaç TL?, How much is the US Dollar in Turkish Lira today? ,finance
+15,İstanbul'dan Ankara'ya kaç km?, How many kilometers is it from Istanbul to Ankara? ,geography
+24,Python'da liste tanımlama yöntemi nedir?, How do you define a list in Python? ,coding
+25,Ankara'da kaç kişi yaşıyor?, How many people live in Ankara? ,geography
+26,Kahve içmek uykuyu bozar mı?, Does drinking coffee disrupt sleep? ,general
+27,Özgeçmişe hangi başlıklar yazılır?, What headings should be included in a resume/CV? ,career
+28,Git ile yeni dal oluşturma nasıl yapılır?, How do you create a new branch using Git? ,coding
+29,Makine öğrenmesini kısaca açıklar mısın?, Can you briefly explain machine learning? ,general
+30,Suyun kaynama noktası nedir?, What is the boiling point of water? ,general
+31,Türkiye'nin başkenti hangi şehir?, Which city is the capital of Turkey? ,geography
+32,Python sözlük veri yapısı nasıl kullanılır?, How do you use the dictionary data structure in Python? ,coding
+33,REST API ne işe yarar?, What is the purpose of a REST API? ,coding
+34,Çalışan bir Docker konteynerini nasıl kapatırım?, How do I shut down a running Docker container? ,coding
+35,SQL join çeşitlerini açıklar mısın?, Can you explain the different types of SQL joins? ,coding
+36,2026 vergi oranı nedir?, What is the tax rate for 2026? ,finance
+37,Python 3'te print nasıl kullanılır?, How do you use print in Python 3? ,coding
+38,Euro bugün kaç TL?, How much is the Euro in Turkish Lira today? ,finance
+39,Ankara'dan İzmir'e kaç km?, How many kilometers is it from Ankara to Izmir? ,geography
+40,Python'da liste nasıl silinir?, How do you delete a list in Python? ,coding
+41,Çay uykuyu nasıl etkiler?, How does tea affect sleep? ,general
+42,Git'te branch nasıl silinir?, How do you delete a branch in Git? ,coding
+43,Derin öğrenme nedir?, What is deep learning? ,coding
+44,Docker container nasıl başlatılır?, How do you start a Docker container? ,coding
+45,SQL'de index türleri nelerdir?, What are the types of indexes in SQL? ,coding
+46,Bir CV'de hangi bölümler olmamalı?, What sections should NOT be included in a CV? ,career
+47,Su kaç derecede donar?, At what temperature does water freeze? ,general

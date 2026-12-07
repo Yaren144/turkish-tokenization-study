@@ -1,0 +1,25 @@
+query_a,query_b,label,type
+Python'da liste nasıl oluşturulur?,Python'da liste tanımlama yöntemi nedir?,same,paraphrase
+Ankara'nın nüfusu kaç?,Ankara'da kaç kişi yaşıyor?,same,paraphrase
+Kahve uykuyu nasıl etkiler?,Kahve içmek uykuyu bozar mı?,same,paraphrase
+Bir CV'de hangi bölümler olmalı?,Özgeçmişe hangi başlıklar yazılır?,same,paraphrase
+Git'te branch nasıl açılır?,Git ile yeni dal oluşturma nasıl yapılır?,same,paraphrase
+Makine öğrenmesi nedir?,Makine öğrenmesini kısaca açıklar mısın?,same,paraphrase
+Su kaç derecede kaynar?,Suyun kaynama noktası nedir?,same,paraphrase
+Türkiye'nin başkenti neresidir?,Türkiye'nin başkenti hangi şehir?,same,paraphrase
+Python'da dictionary nasıl kullanılır?,Python sözlük veri yapısı nasıl kullanılır?,same,code_mixed
+REST API nedir?,REST API ne işe yarar?,same,code_mixed
+Docker container nasıl durdurulur?,Çalışan bir Docker konteynerini nasıl kapatırım?,same,code_mixed
+SQL'de join türleri nelerdir?,SQL join çeşitlerini açıklar mısın?,same,code_mixed
+2024 vergi oranı nedir?,2026 vergi oranı nedir?,different,date
+Python 2'de print nasıl kullanılır?,Python 3'te print nasıl kullanılır?,different,version
+Dolar bugün kaç TL?,Euro bugün kaç TL?,different,entity
+İstanbul'dan Ankara'ya kaç km?,Ankara'dan İzmir'e kaç km?,different,entity
+Python'da liste nasıl oluşturulur?,Python'da liste nasıl silinir?,different,misleading
+Kahve uykuyu nasıl etkiler?,Çay uykuyu nasıl etkiler?,different,misleading
+Git'te branch nasıl açılır?,Git'te branch nasıl silinir?,different,misleading
+Makine öğrenmesi nedir?,Derin öğrenme nedir?,different,misleading
+Docker container nasıl durdurulur?,Docker container nasıl başlatılır?,different,misleading
+SQL'de join türleri nelerdir?,SQL'de index türleri nelerdir?,different,misleading
+Bir CV'de hangi bölümler olmalı?,Bir CV'de hangi bölümler olmamalı?,different,misleading
+Su kaç derecede kaynar?,Su kaç derecede donar?,different,misleading

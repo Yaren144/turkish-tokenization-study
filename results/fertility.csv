@@ -1,0 +1,11 @@
+tokenizer,lang,tokens,words,fertility
+cl100k_base,tr,472,171,2.76
+cl100k_base,en,344,293,1.17
+berturk,tr,316,171,1.85
+berturk,en,536,293,1.83
+o200k_base,tr,363,171,2.12
+o200k_base,en,344,293,1.17
+minilm,tr,321,171,1.88
+minilm,en,371,293,1.27
+bge_m3,tr,321,171,1.88
+bge_m3,en,371,293,1.27

@@ -1,0 +1,7 @@
+pandas
+tiktoken
+transformers
+sentencepiece
+sentence-transformers
+nltk
+faker
